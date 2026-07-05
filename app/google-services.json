@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1039083900404",
+    "project_id": "optiontrading-7ed52",
+    "storage_bucket": "optiontrading-7ed52.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1039083900404:android:d7712388effb2ae18cfda1",
+        "android_client_info": {
+          "package_name": "com.example.optiontrading"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA2ja57uiFjsymjJE3SX6vc356OlufgU9k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
